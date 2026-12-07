@@ -1,0 +1,47 @@
+C – Context:
+I am building a student dropout early-warning system for a college. The college wants to
+find students who may drop out so that counsellors and mentors can help them early.
+Student data includes attendance percentage, average marks, number of backlogs, fee
+pending (Yes/No) and scholarship (Yes/No). I will work in Google Colab with Python, store
+the results live in Google Sheets using gspread, and build a live dashboard in Power BI.
+
+O – Objective:
+Build an end-to-end machine learning solution that predicts each student's dropout
+probability and assigns a risk level (High, Medium or Low) with a suggested action. The
+results must be saved to a Google Sheet so that Power BI can read them from a link. When I
+change a value in Colab and rerun it, I should be able to click Refresh in Power BI and
+see the change.
+
+S – Style:
+- Python code for Google Colab, using only simple libraries: pandas, scikit-learn, gspread.
+- Small data typed directly in the code (about 5 current students plus a small set of past
+  students for training). Do not use CSV uploads.
+- Short, clearly labelled steps with a comment for each step, and no complex code.
+
+T – Tone:
+Simple, professional and beginner-friendly. Explain each step in plain language.
+
+A – Audience:
+College administrators, counsellors and mentors, and students learning data science and
+Power BI. They are not machine learning experts.
+
+R – Response:
+1. A Google Colab notebook with these steps: import libraries, typed-in data, train a
+   Random Forest model, predict dropout probability, assign risk level and suggested action,
+   calculate feature importance, sign in to Google, write the results to Google Sheets,
+   and print the Power BI links.
+2. Two Google Sheet tabs: predictions and feature importance. The link for each must work in
+   Power BI under Get Data > Web.
+3. A Power BI dashboard guide that lists each visual and its exact fields:
+   - KPI cards (Total Students, High Risk, Medium Risk, Avg Dropout Risk)
+   - Risk donut chart
+   - Risk by scholarship (stacked bar)
+   - Attendance vs marks (scatter)
+   - Key factors behind dropout (bar)
+   - Slicers (risk level, fee pending, scholarship)
+   - Priority student table
+4. Clear headings for every visual, and steps for refreshing the dashboard after a change.
+5. A privacy note: use student IDs only, never names or contact details, because the sheet
+   link lets anyone with it view the data.
+6. A reminder that the training data is only a demo, and a real model needs hundreds of
+   past students.
